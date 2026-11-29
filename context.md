@@ -75,7 +75,7 @@ content visible without JavaScript.
 - Discord: `sam_7249` — `https://discord.com/users/458411121813094412` (the contact button links to the profile and copies the handle)
 - Location: Pune, Maharashtra, India (UTC+5:30)
 - Education: B.Tech CSE, Artificial Intelligence & Data Science, MIT World
-  Peace University, Pune, 2021 – present
+  Peace University, Pune, 2021 – 2026 (CGPA 7.5)
 - Experience: Game Developer Trainee, Firebird VR, Feb – May 2026 (Unity, C#)
 - Recognition: First Runner-Up, iQOO Hackathon Pune 2026 (working professionals
   category); grand-finale participant
@@ -111,13 +111,17 @@ repos and are not listed.
   wired in `lib/projects.ts`; set it and a "Live demo" link appears in the row.
 - Deployment target/domain for `metadataBase` and OG images
 - Whether the Firebird VR role should have a longer write-up
+- Workshops and the 12th-grade result from the résumé are not on the site; the
+  credentials band keeps to degree, experience, and recognition
 
 ### Résumé PDF
 
 `public/samarth-rachcha-resume.pdf` is built from the LaTeX source in
 `~/Downloads/Samarth_Rachcha_Resume.tex` with the phone number removed. The
 `mailto:` link in the header is fixed up in that copy; everything else is
-unchanged. Rebuild after editing the source:
+unchanged. The source dated 2026-11-28 adds the phone number and closes the
+degree at 2026; the published copy strips the phone and keeps the new dates.
+Rebuild after editing the source:
 
 ```bash
 cp ~/Downloads/Samarth_Rachcha_Resume.tex /tmp/resume-build/

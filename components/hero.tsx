@@ -34,8 +34,8 @@ export function Hero() {
             style={{ animationDelay: "120ms" }}
           >
             I build learning systems end to end — the data path, the model, and
-            the interface that puts it in someone&apos;s hands. Five of them are
-            indexed below.
+            the interface that puts it in someone&apos;s hands. Seven are indexed
+            below.
           </p>
 
           <div

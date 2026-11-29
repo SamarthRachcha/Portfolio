@@ -5,7 +5,8 @@ const background = [
     lines: [
       "Artificial Intelligence & Data Science",
       "MIT World Peace University, Pune",
-      "2021 — present",
+      "2021 — 2026",
+      "CGPA 7.5",
     ],
   },
   {
