@@ -70,7 +70,7 @@ export function Contact() {
                 <ArrowUpRight aria-hidden="true" className="size-3.5" />
               </a>
 
-              <CopyDiscord />
+              <CopyDiscord id={process.env.DISCORD_ID} />
 
               <a
                 href={RESUME_URL}

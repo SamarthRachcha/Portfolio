@@ -24,6 +24,9 @@ pnpm build
 pnpm lint
 ```
 
+Create `.env.local` with `DISCORD_ID=<numeric Discord user id>`; the contact
+chip links to that profile. Without it, the chip still copies the handle.
+
 ## Structure
 
 ```text
