@@ -26,9 +26,10 @@ export function Contact() {
 
         <div className="grid gap-12 py-16 md:grid-cols-12 md:gap-8 md:py-24">
           <div className="md:col-span-8">
-            <h2 className="font-serif text-[clamp(2.4rem,6vw,5.1rem)] leading-[0.97] tracking-[-0.03em]">
-              Let&apos;s build the part{" "}
-              <em className="text-paper/55">after</em> the notebook.
+            <h2 className="font-serif text-[clamp(2.4rem,6vw,5.1rem)] leading-[0.97] tracking-[-0.03em] text-balance">
+              Feel free to{" "}
+              <em className="text-paper/55">contact</em> me if you have any
+              questions
             </h2>
             <p className="mt-7 max-w-lg text-[0.95rem] leading-7 text-paper/65">
               If you want to talk about a model that needs a front door, or a
