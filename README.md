@@ -35,7 +35,7 @@ components/
   credentials.tsx         education / experience / recognition band
   smooth-scroll.tsx       Lenis root provider
   reveal.tsx              Motion scroll reveal
-  site-header.tsx         sticky header + scroll progress
+  site-header.tsx         sticky header, mobile menu, scroll progress
   hero.tsx
   work-index.tsx          expandable featured-project rows
   archive-index.tsx       compact repository list

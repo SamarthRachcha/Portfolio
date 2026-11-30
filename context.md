@@ -66,6 +66,10 @@ scroll-progress line, and the expandable work rows. `prefers-reduced-motion`
 disables animation (CSS and Lenis), and a `<noscript>` rule keeps revealed
 content visible without JavaScript.
 
+Below `md` the section links collapse into a menu button. The panel opens as a
+sheet under the header and closes on Escape, an outside tap, a link tap, or
+when the desktop nav returns.
+
 ## Content
 
 ### Profile (from résumé)
@@ -140,7 +144,7 @@ components/
   credentials.tsx         education / experience / recognition band
   smooth-scroll.tsx       client Lenis provider
   reveal.tsx              client Motion reveal wrapper
-  site-header.tsx         sticky header + scroll progress
+  site-header.tsx         sticky header, mobile menu, scroll progress
   theme-toggle.tsx        light/dark switch, reads the .dark class
   hero.tsx
   work-index.tsx          expandable project rows
