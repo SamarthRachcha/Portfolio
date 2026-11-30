@@ -79,7 +79,7 @@ when the desktop nav returns.
 - Discord: `sam_7249` — `https://discord.com/users/458411121813094412` (the contact button links to the profile and copies the handle)
 - Location: Pune, Maharashtra, India (UTC+5:30)
 - Education: B.Tech CSE, Artificial Intelligence & Data Science, MIT World
-  Peace University, Pune, 2021 – 2026 (CGPA 7.5)
+  Peace University, Pune, 2021 – 2026
 - Experience: Game Developer Trainee, Firebird VR, Feb – May 2026 (Unity, C#)
 - Recognition: First Runner-Up, iQOO Hackathon Pune 2026 (working professionals
   category); grand-finale participant
