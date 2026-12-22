@@ -39,13 +39,14 @@ export const projects: Project[] = [
   {
     slug: "financial-advisor",
     title: "Financial Advisor Agent",
-    summary: "A conversational finance tool with real calculators behind it.",
-    year: "2025",
-    stack: ["Python", "Flask", "LangChain", "Gemini"],
+    summary:
+      "A finance assistant that answers with calculators, not arithmetic.",
+    year: "2026",
+    stack: ["Python", "LangChain", "Gemini", "Flask", "React"],
     details: [
-      "A Flask app around LangChain and Gemini. Compound interest, portfolio allocation and retirement projections run as plain Python functions; the model explains the numbers rather than inventing them.",
-      "Optional NewsAPI headlines give the conversation market context, and the single-page chat posts to one /ask endpoint.",
-      "The advisor sits inside a broader agentic-platform experiment: central task routing, tool integration, memory and stateful, context-aware conversations.",
+      "Typed tool calling rather than a prompt-only loop: Gemini picks from five Python calculators — compound interest, ROI, allocation, retirement, Sharpe comparison — plus NewsAPI headlines and optional yfinance quotes. Python validates the arguments and runs the maths; the model only explains.",
+      "A verification gate sits between the tools and the reply. Missing inputs become a clarifying question, and an answer that never quotes the calculator's figures gets the verified result appended. Every response carries an educational-only disclaimer, plus a warning if it promises guaranteed returns.",
+      "One Flask /ask endpoint returns the answer and the steps taken; the React chat prints those under each reply. Parameters come from the user's own sentence by regex, and 32 stdlib tests run the loop against a fake model — no key, no network.",
     ],
     repo: `${GITHUB_URL}/AgenticAI`,
   },

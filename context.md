@@ -92,7 +92,7 @@ before adding it or the résumé PDF itself to `public/`.
 | Project | Repository | What it actually is |
 | --- | --- | --- |
 | Crowd Density Advisor | `Capstone-project` | 1080p CCTV pipeline, CSRNet + VGG-16, LSTM forecast, MAE 2.361 / RMSE 3.432, ~40% over baseline, 15.8 FPS on T4, FastAPI + Streamlit |
-| Financial Advisor Agent | `AgenticAI` | Flask + LangChain + Gemini, deterministic finance calculators, NewsAPI context; part of a broader agentic platform |
+| Financial Advisor Agent | `AgenticAI` | Gemini typed tool calling over 5 Python calculators + NewsAPI/yfinance, verification gate, disclaimer, Flask `/ask` + React chat with steps, 32 stdlib tests |
 | Beverage Recommender | `Big-Data-Project` | PySpark ALS on 1.5M reviews, 80/20 split, RMSE 0.55 |
 | Digit Recognition from Scratch | `HandwrittenDigitRecognition` | NumPy two-layer network, manual backprop, SMOTE, scikit-learn evaluation |
 | Text Generation with LSTMs | `Text_Generation_AI` | TensorFlow/Keras, two 128-unit LSTM layers, 10-word windows, 1M-character news corpus, top-k sampling |

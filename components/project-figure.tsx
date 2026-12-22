@@ -247,10 +247,19 @@ function CrowdArt() {
 
 /* ---------------------------------------------------------------- agent -- */
 
-const tools = [
-  { y: 8, label: "compound interest" },
-  { y: 48, label: "portfolio allocation" },
-  { y: 88, label: "retirement projection" },
+const toolGroups = [
+  {
+    y: 16,
+    label: "5 CALCULATORS",
+    detail: "PYTHON FUNCTIONS",
+    center: 38,
+  },
+  {
+    y: 76,
+    label: "NEWS + MARKET",
+    detail: "NEWSAPI · YFINANCE",
+    center: 98,
+  },
 ];
 
 function AgentArt() {
@@ -262,11 +271,13 @@ function AgentArt() {
       className="block h-auto w-full"
     >
       <title id="fig-agent-title">
-        Financial advisor: orchestrator and calculator tools
+        Financial advisor: tool calling, calculators and a verification gate
       </title>
       <desc id="fig-agent-desc">
-        A chat request enters an orchestrator, which routes to three Python
-        calculators; their results become the answer.
+        A chat request goes to Gemini with typed tools. It calls Python
+        calculators or live market data, a verification gate checks the answer
+        against what the tools returned, and the reply comes back with the
+        steps it took.
       </desc>
 
       <g>
@@ -311,7 +322,7 @@ function AgentArt() {
           fill="var(--ink)"
           textAnchor="middle"
         >
-          ORCHESTRATOR
+          MODEL
         </text>
         <text
           x="190"
@@ -320,96 +331,126 @@ function AgentArt() {
           fill="var(--ink-muted)"
           textAnchor="middle"
         >
-          LANGCHAIN
+          TOOL CALLING
         </text>
       </g>
 
-      {tools.map((tool) => {
-        const center = tool.y + 16;
-        return (
-          <g key={tool.label}>
-            <path
-              d={`M 250 68 H 276 V ${center} H 294`}
-              fill="none"
-              stroke="var(--ink)"
-              strokeWidth="1"
-            />
-            <path
-              d={`M 294,${center - 4} L 300,${center} L 294,${center + 4}`}
-              fill="none"
-              stroke="var(--ink)"
-              strokeWidth="1"
-            />
-            <rect
-              x="300"
-              y={tool.y}
-              width="170"
-              height="32"
-              fill="var(--paper)"
-              stroke="var(--rule)"
-            />
-            <text
-              x="312"
-              y={center + 4}
-              style={{ fontFamily: sans, fontSize: 13 }}
-              fill="var(--ink)"
-            >
-              {tool.label}
-            </text>
-          </g>
-        );
-      })}
-
-      {tools.map((tool) => {
-        const center = tool.y + 16;
-        return (
-          <g key={`out-${tool.label}`}>
-            <line
-              x1="470"
-              y1={center}
-              x2="510"
-              y2={center}
-              stroke="var(--ink)"
-              strokeWidth="1"
-            />
-            <path
-              d={`M 510,${center - 4} L 516,${center} L 510,${center + 4}`}
-              fill="none"
-              stroke="var(--ink)"
-              strokeWidth="1"
-            />
-          </g>
-        );
-      })}
+      {toolGroups.map((group) => (
+        <g key={group.label}>
+          <path
+            d={`M 250 68 H 262 V ${group.center} H 274`}
+            fill="none"
+            stroke="var(--ink)"
+            strokeWidth="1"
+          />
+          <path
+            d={`M 274,${group.center - 4} L 280,${group.center} L 274,${group.center + 4}`}
+            fill="none"
+            stroke="var(--ink)"
+            strokeWidth="1"
+          />
+          <rect
+            x="280"
+            y={group.y}
+            width="168"
+            height="44"
+            fill="var(--paper)"
+            stroke="var(--rule)"
+          />
+          <text
+            x="292"
+            y={group.y + 19}
+            style={labelStyle}
+            fill="var(--ink)"
+          >
+            {group.label}
+          </text>
+          <text
+            x="292"
+            y={group.y + 34}
+            style={smallStyle}
+            fill="var(--ink-muted)"
+          >
+            {group.detail}
+          </text>
+        </g>
+      ))}
 
       <g>
+        <line
+          x1="448"
+          y1="68"
+          x2="470"
+          y2="68"
+          stroke="var(--ink)"
+          strokeWidth="1"
+        />
+        <path
+          d="M 470,64 L 476,68 L 470,72"
+          fill="none"
+          stroke="var(--ink)"
+          strokeWidth="1"
+        />
         <rect
-          x="520"
-          y="28"
-          width="196"
-          height="80"
+          x="476"
+          y="44"
+          width="92"
+          height="48"
           fill="var(--paper)"
           stroke="var(--ink)"
           strokeWidth="1.3"
         />
-        {[24, 38, 18].map((height, index) => (
-          <rect
+        <text
+          x="522"
+          y="64"
+          style={labelStyle}
+          fill="var(--ink)"
+          textAnchor="middle"
+        >
+          VERIFY
+        </text>
+        <text
+          x="522"
+          y="80"
+          style={smallStyle}
+          fill="var(--ink-muted)"
+          textAnchor="middle"
+        >
+          GATE
+        </text>
+      </g>
+
+      <Arrow x1={568} x2={596} y={68} />
+
+      <g>
+        <rect
+          x="604"
+          y="30"
+          width="112"
+          height="76"
+          fill="var(--paper)"
+          stroke="var(--ink)"
+          strokeWidth="1.3"
+        />
+        {[78, 60, 42].map((width, index) => (
+          <line
             key={index}
-            x={544 + index * 44}
-            y={92 - height}
-            width="26"
-            height={height}
-            fill={index === 0 ? "var(--accent)" : "var(--ink)"}
-            fillOpacity={index === 0 ? 1 : 0.18}
+            x1="618"
+            y1={48 + index * 14}
+            x2={618 + width}
+            y2={48 + index * 14}
+            stroke="var(--ink)"
+            strokeOpacity="0.3"
+            strokeWidth="1.5"
           />
         ))}
         <line
-          x1="536"
-          y1="92"
-          x2="700"
-          y2="92"
-          stroke="var(--rule)"
-          strokeWidth="1"
+          x1="618"
+          y1="90"
+          x2="646"
+          y2="90"
+          stroke="var(--accent)"
+          strokeWidth="2"
         />
       </g>
 
@@ -419,7 +460,7 @@ function AgentArt() {
         style={smallStyle}
         fill="var(--ink-muted)"
       >
-        THE MODEL EXPLAINS; PYTHON CALCULATES
+        THE MODEL CALLS TOOLS; PYTHON RUNS THEM
       </text>
       <text
         x="716"
@@ -428,7 +469,7 @@ function AgentArt() {
         fill="var(--ink-muted)"
         textAnchor="end"
       >
-        ONE /ASK ENDPOINT
+        ONE /ASK → REACT CHAT + STEPS
       </text>
     </svg>
   );
@@ -1348,9 +1389,9 @@ const plates: Record<string, Plate> = {
     art: <CrowdArt />,
   },
   "financial-advisor": {
-    meta: "orchestrator → tools",
+    meta: "tools → verify → reply",
     caption:
-      "The model routes the question and writes the explanation; the numbers come from plain Python functions behind it.",
+      "The model picks the tool and writes the explanation; Python runs the maths, and a gate checks the answer against what the tools actually returned.",
     art: <AgentArt />,
   },
   "beverage-recommender": {
