@@ -123,8 +123,8 @@ repos and are not listed.
 `public/samarth-rachcha-resume.pdf` is built from the LaTeX source in
 `~/Downloads/Samarth_Rachcha_Resume.tex` with the phone number removed. The
 `mailto:` link in the header is fixed up in that copy; everything else is
-unchanged. The source dated 2026-11-28 adds the phone number and closes the
-degree at 2026; the published copy strips the phone and keeps the new dates.
+unchanged. The source dated 2026-12-22 updates the Financial Advisor entry and
+keeps CGPA 7.5; the published copy strips the phone and keeps the new dates.
 Rebuild after editing the source:
 
 ```bash
@@ -132,6 +132,9 @@ cp ~/Downloads/Samarth_Rachcha_Resume.tex /tmp/resume-build/
 # delete the "7755929201 $|$" line, compile twice with pdflatex
 cp /tmp/resume-build/Samarth_Rachcha_Resume.pdf public/samarth-rachcha-resume.pdf
 ```
+
+Bump the `?v=` query on `RESUME_URL` in `lib/projects.ts` whenever the PDF is
+rebuilt, so browsers fetch the new copy instead of a cached one.
 
 ## Architecture
 
