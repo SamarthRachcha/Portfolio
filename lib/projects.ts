@@ -20,7 +20,7 @@ export const GITHUB_URL = "https://github.com/SamarthRachcha";
 export const LINKEDIN_URL =
   "https://www.linkedin.com/in/samarth-r-38782b196/";
 export const EMAIL = "samarth.rachcha@gmail.com";
-export const RESUME_URL = "/samarth-rachcha-resume.pdf?v=2026-12-23-url-small";
+export const RESUME_URL = "/samarth-rachcha-resume.pdf?v=2026-12-23-url-bold";
 
 export const projects: Project[] = [
   {
