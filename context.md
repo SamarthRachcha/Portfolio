@@ -111,8 +111,9 @@ repos and are not listed.
 
 ### Remaining gaps (need your input)
 
-- Live demos: no featured repo has a deployed URL. `Project.demo` is already
-  wired in `lib/projects.ts`; set it and a "Live demo" link appears in the row.
+- Live demo: Financial Advisor Agent runs at
+  `https://frontend-five-vert-34.vercel.app/`; `Project.demo` renders its link
+  beside the repository link in the expanded project row.
 - Deployment target/domain for `metadataBase` and OG images
 - Whether the Firebird VR role should have a longer write-up
 - Workshops and the 12th-grade result from the résumé are not on the site; the
@@ -122,9 +123,10 @@ repos and are not listed.
 
 `public/samarth-rachcha-resume.pdf` is built from the LaTeX source in
 `~/Downloads/Samarth_Rachcha_Resume.tex` with the phone number removed. The
-`mailto:` link in the header is fixed up in that copy; everything else is
-unchanged. The source dated 2026-12-22 updates the Financial Advisor entry and
-keeps CGPA 7.5; the published copy strips the phone and keeps the new dates.
+`mailto:` link in the header is fixed up in that copy. The source dated
+2026-12-22 updates the Financial Advisor entry, keeps CGPA 7.5, removes the
+dates from project headings, and links the Financial Advisor heading to its
+live demo; the published copy strips the phone.
 Rebuild after editing the source:
 
 ```bash
