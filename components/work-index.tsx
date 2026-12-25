@@ -138,8 +138,8 @@ export function WorkIndex() {
                               rel="noreferrer noopener"
                               className="group/demo label inline-flex items-center gap-2 border-b border-ink/25 pb-1.5 text-ink transition-colors hover:border-accent hover:text-accent"
                             >
-                              <span className="normal-case tracking-[0.04em]">
-                                Live demo
+                              <span className="normal-case tracking-[0.04em] break-all">
+                                {project.demo}
                               </span>
                               <ArrowUpRight
                                 aria-hidden="true"
