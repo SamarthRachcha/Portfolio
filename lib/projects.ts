@@ -20,7 +20,7 @@ export const GITHUB_URL = "https://github.com/SamarthRachcha";
 export const LINKEDIN_URL =
   "https://www.linkedin.com/in/samarth-r-38782b196/";
 export const EMAIL = "samarth.rachcha@gmail.com";
-export const RESUME_URL = "/samarth-rachcha-resume.pdf?v=2026-12-23-url-bold";
+export const RESUME_URL = "/samarth-rachcha-resume.pdf?v=2026-12-25";
 
 export const projects: Project[] = [
   {
@@ -49,7 +49,7 @@ export const projects: Project[] = [
       "One Flask /ask endpoint returns the answer and the steps taken; the React chat prints those under each reply. Parameters come from the user's own sentence by regex, and 32 stdlib tests run the loop against a fake model — no key, no network.",
     ],
     repo: `${GITHUB_URL}/AgenticAI`,
-    demo: "https://frontend-five-vert-34.vercel.app/",
+    demo: "https://agentic-ai-ruby-eta.vercel.app/",
   },
   {
     slug: "beverage-recommender",

@@ -112,7 +112,7 @@ repos and are not listed.
 ### Remaining gaps (need your input)
 
 - Live demo: Financial Advisor Agent runs at
-  `https://frontend-five-vert-34.vercel.app/`; `Project.demo` renders its link
+  `https://agentic-ai-ruby-eta.vercel.app/`; `Project.demo` renders its link
   beside the repository link in the expanded project row.
 - Deployment target/domain for `metadataBase` and OG images
 - Whether the Firebird VR role should have a longer write-up
